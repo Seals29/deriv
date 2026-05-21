@@ -1,0 +1,9 @@
+{
+  "ticket_id": "string",
+  "subject": "string",
+  "message": "string",
+  "channel": "string",
+  "created_at": "string",
+  "text_for_model": "string",
+  "char_count": 0
+}
