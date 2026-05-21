@@ -4,7 +4,7 @@ from dataclasses import dataclass
 import numpy as np
 import pandas as pd
 from google import genai
-# client = genai.Client(api_key="AIzaSyCQf-JtRHaZ_xLlL4Hs1nTZabYoWy5Ssx4")
+# client = genai.Client(api_key="x")
 
 # ==========================================
 # 1. MODEL DATA (DATACLASSES)
